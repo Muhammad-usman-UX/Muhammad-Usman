@@ -1,7 +1,5 @@
-<!DOCTYPE html>
-
-<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&amp;family=Newsreader:ital,opsz,wght@1,6..72,400&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}
+<!DOCTYPE html><html class="dark" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&amp;family=Newsreader:ital,opsz,wght@1,6..72,400&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}
 /* Custom interactive card tilt & flip micro-transitions */
 .stat-card {
   perspective: 1000px;
@@ -33,31 +31,22 @@
   transform: translateY(0);
 }
 
-/* Hero Portrait Sketch to Color transition */
-.portrait-sketch-card {
-  transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
-  box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.12), 0 0 0 1px rgba(13, 14, 18, 0.08);
+/* Hero Portrait Sleek Architectural ID Card */
+.portrait-id-card {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.12), 0 0 0 1px rgba(0, 0, 0, 0.06);
 }
-.portrait-sketch-card:hover {
-  box-shadow: 0 20px 48px -10px rgba(200, 243, 34, 0.28), 0 0 0 2px #c8f322;
-  transform: translateY(-3px) scale(1.02);
+.portrait-id-card:hover {
+  box-shadow: 0 24px 50px -12px rgba(212, 255, 50, 0.35), 0 0 0 2px #d4ff32;
+  transform: translateY(-4px);
 }
-.portrait-img-sketch {
-  filter: grayscale(100%) contrast(170%) brightness(108%);
-  transition: filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+.portrait-id-img {
+  filter: grayscale(100%) contrast(115%) brightness(102%);
+  transition: filter 0.5s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
 }
-.portrait-sketch-card:hover .portrait-img-sketch {
+.portrait-id-card:hover .portrait-id-img {
   filter: grayscale(0%) contrast(100%) brightness(100%);
-  transform: scale(1.06);
-}
-.sketch-overlay-grid {
-  background-size: 8px 8px;
-  background-image: linear-gradient(to right, rgba(0, 0, 0, 0.06) 1px, transparent 1px),
-                    linear-gradient(to bottom, rgba(0, 0, 0, 0.06) 1px, transparent 1px);
-  transition: opacity 0.6s ease;
-}
-.portrait-sketch-card:hover .sketch-overlay-grid {
-  opacity: 0;
+  transform: scale(1.02);
 }
 
 /* Dynamic Interactive Scrolling Architectural Grid */
@@ -96,36 +85,201 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <div class="flex flex-col w-full selection:bg-primary-container selection:text-on-primary-fixed">
 <!-- ==========================================
-       SECTION 1: HERO (Pristine Crisp White Base + Hover-Only WebGL Chromatic Wave Shader)
+       SECTION 1: HERO (Pristine Crisp White Base + Restored WebGL Chromatic Wave Shader)
        ========================================== -->
-<section class="relative w-full px-margin-mobile md:px-margin min-h-[960px] flex flex-col justify-between pt-space-lg pb-space-xl overflow-hidden bg-[#fafafa] text-[#0d0e12]" id="hero">
-<!-- WebGL Hover-Only Chromatic Wave Shader Canvas -->
-<div class="absolute inset-0 w-full h-full overflow-hidden pointer-events-none z-0">
+<section class="relative w-full px-margin-mobile md:px-margin min-h-[85vh] flex flex-col justify-between overflow-hidden bg-[#fafbfe] text-[#0d0e12] py-6" id="hero" style="position: relative; overflow: hidden; background: #fafbfe;">
+<!-- Restored Exact WebGL Chromatic Wave Shader Canvas -->
+<!-- STITCH_SHADER_START:ANIMATION_34 class="absolute inset-0 w-full h-full pointer-events-none z-0" -->
+<div class="absolute inset-0 w-full h-full pointer-events-none z-0" style="display:block;">
+<canvas id="shader-canvas-ANIMATION_34" style="display:block;width:100%;height:100%" width="1280" height="42567"></canvas>
+<script>
+(function() {
+  const canvas = document.getElementById('shader-canvas-ANIMATION_34');
 
-<!-- Subtle Ambient Edge Fade for flawless framing -->
-<div class="absolute inset-0 bg-gradient-to-b from-[#fafafa]/50 via-transparent to-[#fafafa]/70 pointer-events-none"></div>
+  // Sync the WebGL drawing-buffer size with the CSS-driven layout size.
+  // This fires on initial layout and whenever the element is resized.
+  function syncSize() {
+    const w = canvas.clientWidth  || 1280;
+    const h = canvas.clientHeight || 720;
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width  = w;
+      canvas.height = h;
+    }
+  }
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(syncSize).observe(canvas);
+  }
+  syncSize();
+
+  const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+  if (!gl) return;
+  const vs = `attribute vec2 a_position;
+varying vec2 v_texCoord;
+void main() {
+  v_texCoord = a_position * 0.5 + 0.5;
+  gl_Position = vec4(a_position, 0.0, 1.0);
+}`;
+  const fs = `precision highp float;
+uniform float u_time;
+uniform vec2 u_resolution;
+uniform vec2 u_mouse;
+varying vec2 v_texCoord;
+
+// Simplex noise implementation
+vec3 mod289(vec3 x) { return x - floor(x * (1.0 / 289.0)) * 289.0; }
+vec2 mod289(vec2 x) { return x - floor(x * (1.0 / 289.0)) * 289.0; }
+vec3 permute(vec3 x) { return mod289(((x*34.0)+1.0)*x); }
+
+float snoise(vec2 v) {
+    const vec4 C = vec4(0.211324865405187,
+                        0.366025403784439,
+                       -0.577350269189626,
+                        0.024390243902439);
+    vec2 i  = floor(v + dot(v, C.yy) );
+    vec2 x0 = v -   i + dot(i, C.xx);
+    vec2 i1;
+    i1 = (x0.x > x0.y) ? vec2(1.0, 0.0) : vec2(0.0, 1.0);
+    vec4 x12 = x0.xyxy + C.xxzz;
+    x12.xy -= i1;
+    i = mod289(i);
+    vec3 p = permute( permute( i.y + vec3(0.0, i1.y, 1.0 ))
+        + i.x + vec3(0.0, i1.x, 1.0 ));
+    vec3 m = max(0.5 - vec3(dot(x0,x0), dot(x12.xy,x12.xy), dot(x12.zw,x12.zw)), 0.0);
+    m = m*m ;
+    m = m*m ;
+    vec3 x = 2.0 * fract(p * C.www) - 1.0;
+    vec3 h = abs(x) - 0.5;
+    vec3 ox = floor(x + 0.5);
+    vec3 a0 = x - ox;
+    m *= 1.79284291400159 - 0.85373472095314 * ( a0*a0 + h*h );
+    vec3 g;
+    g.x  = a0.x  * x0.x  + h.x  * x0.y;
+    g.yz = a0.yz * x12.xz + h.yz * x12.yw;
+    return 130.0 * dot(m, g);
+}
+
+void main() {
+    vec2 uv = gl_FragCoord.xy / u_resolution.xy;
+    vec2 mouseNorm = u_mouse.xy / u_resolution.xy;
+    
+    // Crisp pure off-white base background
+    vec3 baseWhite = vec3(0.985, 0.988, 0.992);
+    
+    // Coordinate aspect correction
+    vec2 st = uv;
+    st.x *= u_resolution.x / u_resolution.y;
+    vec2 mst = mouseNorm;
+    mst.x *= u_resolution.x / u_resolution.y;
+
+    float dist = length(st - mst);
+    float t = u_time * 0.85;
+    
+    // Fluid wave dynamics
+    float w1 = sin(uv.x * 5.2 + uv.y * 3.4 + t + snoise(uv * 3.2 + t * 0.25) * 2.2);
+    float w2 = cos(uv.x * 4.0 - uv.y * 4.6 - t * 0.75 + snoise(uv * 3.6 - t * 0.3) * 1.8);
+    float w3 = sin((uv.x + uv.y) * 4.4 + t * 1.15);
+    float wavePattern = (w1 + w2 + w3) / 3.0; // [-1.0, 1.0]
+    
+    // Interactive ripple localized strictly around cursor hover
+    float ripple = sin(dist * 26.0 - t * 4.2) * exp(-dist * 4.2);
+    
+    // Strictly hover-reactive: falls to zero when mouse is distant
+    float hoverInfluence = smoothstep(0.48, 0.03, dist);
+    
+    // If mouse is inactive/uninitialized at (0,0), keep purely clean white
+    if (u_mouse.x <= 0.0 && u_mouse.y <= 0.0) {
+        hoverInfluence = 0.0;
+    }
+    
+    // Vibrant chromatic wave colors: lime neon (#d4ff32), electric cyan (#00f0ff), deep violet (#6366f1), vivid rose (#f43f5e)
+    vec3 colLime = vec3(0.83, 1.0, 0.20);
+    vec3 colCyan = vec3(0.0, 0.94, 1.0);
+    vec3 colViolet = vec3(0.40, 0.35, 0.98);
+    vec3 colRose = vec3(0.98, 0.22, 0.48);
+    
+    float colorPhase = fract(t * 0.16 + uv.x * 0.45 + uv.y * 0.35 + ripple * 0.35);
+    vec3 waveColor = mix(colCyan, colLime, smoothstep(0.0, 0.33, colorPhase));
+    waveColor = mix(waveColor, colViolet, smoothstep(0.33, 0.66, colorPhase));
+    waveColor = mix(waveColor, colRose, smoothstep(0.66, 1.0, colorPhase));
+    
+    // Active strength driven by hover
+    float activeStrength = hoverInfluence * (0.85 + 0.45 * abs(ripple));
+    float blendFactor = clamp(activeStrength * (0.55 + 0.45 * wavePattern), 0.0, 0.94);
+    
+    vec3 finalColor = mix(baseWhite, waveColor, blendFactor);
+    gl_FragColor = vec4(finalColor, 1.0);
+}`;
+  function cs(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    return s;
+  }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, cs(gl.VERTEX_SHADER, vs));
+  gl.attachShader(prog, cs(gl.FRAGMENT_SHADER, fs));
+  gl.linkProgram(prog);
+  gl.useProgram(prog);
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const pos = gl.getAttribLocation(prog, 'a_position');
+  gl.enableVertexAttribArray(pos);
+  gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
+  const uTime = gl.getUniformLocation(prog, 'u_time');
+  const uRes = gl.getUniformLocation(prog, 'u_resolution');
+  const uMouse = gl.getUniformLocation(prog, 'u_mouse');
+
+  // u_mouse is in pixel coordinates matching u_resolution (ShaderToy convention).
+  // Shaders that need normalized coords should use: u_mouse / u_resolution.
+  let mouse = { x: canvas.width / 2, y: canvas.height / 2 };
+  window.addEventListener('mousemove', (event) => {
+    const rect = canvas.getBoundingClientRect();
+    if (rect.width && rect.height) {
+      const nx = (event.clientX - rect.left) / rect.width;
+      const ny = 1.0 - (event.clientY - rect.top) / rect.height;
+      mouse.x = nx * canvas.width;
+      mouse.y = ny * canvas.height;
+    }
+  });
+
+  function render(t) {
+    if (typeof ResizeObserver === 'undefined') syncSize();
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    if (uTime) gl.uniform1f(uTime, t * 0.001);
+    if (uRes) gl.uniform2f(uRes, canvas.width, canvas.height);
+    if (uMouse) gl.uniform2f(uMouse, mouse.x, mouse.y);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    requestAnimationFrame(render);
+  }
+  render(0);
+})();
+</script>
 </div>
-<!-- Hero Content Layer (High-Contrast, Z-Index 10) -->
+<!-- STITCH_SHADER_END:ANIMATION_34 -->
+<!-- Subtle Ambient Edge Fade for flawless framing -->
+<div class="absolute inset-0 bg-gradient-to-b from-[#fafbfe]/40 via-transparent to-[#fafbfe]/60 pointer-events-none z-[1]"></div>
+<!-- Hero Content Layer (High-Contrast, Position Relative Z-Index 10) -->
 <div class="relative z-10 w-full flex flex-col justify-between h-full my-auto pointer-events-none">
 <!-- Top Metadata Bar -->
-<div class="w-full flex flex-wrap items-center justify-between gap-space-sm pb-space-lg pointer-events-auto">
+<div class="w-full flex flex-wrap items-center justify-between gap-space-sm pointer-events-auto pb-3">
 <div class="flex items-center gap-3">
 <span class="inline-flex w-2.5 h-2.5 rounded-full bg-[#171e00] ring-4 ring-[#c8f322]/50 animate-pulse"></span>
 <span class="font-label-caps text-label-caps text-[#0d0e12] font-bold uppercase tracking-widest">AVAILABLE FOR REMOTE WORK <span class="text-[#757780] mx-1.5">•</span> WORLDWIDE</span>
 </div>
 <div class="flex items-center gap-space-md">
-<div class="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/80 backdrop-blur-md border border-[#0d0e12]/10 shadow-sm">
+<div class="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/85 backdrop-blur-md border border-[#0d0e12]/10 shadow-sm">
 <span class="material-symbols-outlined text-[15px] text-[#526600]">payments</span>
 <span class="font-label-code text-label-code text-[#171e00] font-bold">$10 / HOUR — TRANSPARENT PRICING</span>
 </div>
-<div class="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/80 backdrop-blur-md border border-[#0d0e12]/10 shadow-sm hidden sm:inline-flex">
+<div class="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/85 backdrop-blur-md border border-[#0d0e12]/10 shadow-sm hidden sm:inline-flex">
 <span class="material-symbols-outlined text-[15px] text-[#555860]">schedule</span>
-<span class="font-label-code text-label-code text-[#0d0e12] font-semibold" id="hero-clock">PKT 17:01:36 (UTC+5)</span>
+<span class="font-label-code text-label-code text-[#0d0e12] font-semibold" id="hero-clock">PKT 14:42:41 (UTC+5)</span>
 </div>
 </div>
 </div>
-<!-- Monumental Typography & Hero Sketch-to-Color Portrait Integration -->
-<div class="w-full py-space-sm flex flex-col pointer-events-auto">
+<!-- Monumental Typography & Hero Sleek Architectural ID Portrait Card -->
+<div class="w-full flex flex-col pointer-events-auto py-2">
 <div class="flex items-center gap-3 mb-space-sm">
 <span class="w-10 h-[3px] bg-[#171e00]"></span>
 <span class="font-label-caps text-label-caps text-[#293500] font-bold uppercase tracking-widest">GRAPHICS &amp; UI/UX EXPERT</span>
@@ -134,49 +288,58 @@
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
 <!-- Left Side: Headline & Narrative -->
 <div class="lg:col-span-8 flex flex-col">
-<h1 class="hero-headline font-display-hero text-headline-xl md:text-display-hero text-[#0d0e12] uppercase tracking-tight leading-[0.93] max-w-5xl drop-shadow-sm">
+<h1 class="hero-headline font-display-hero text-headline-xl md:text-display-hero text-[#0d0e12] uppercase tracking-tight leading-[0.93] max-w-5xl drop-shadow-sm" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">
       I SHAPE IDEAS INTO <span class="font-editorial-accent italic lowercase font-normal text-[#44474f] hover:text-[#171e00] transition-colors">impact.</span>
 </h1>
-<div class="mt-space-md grid grid-cols-1 gap-space-md">
-<p class="hero-narrative font-body-lg text-body-lg text-[#32343a] max-w-2xl leading-relaxed font-normal">
+<div class="grid grid-cols-1 mt-3 gap-3">
+<p class="hero-narrative font-body-lg text-body-lg text-[#32343a] max-w-2xl leading-relaxed font-normal" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">
         I'm <span class="text-[#0d0e12] font-bold underline decoration-[#c8f322] decoration-4 underline-offset-4">Muhammad Usman</span>, a graphics &amp; UI/UX expert. I help ambitious startups and small businesses worldwide look monumental, distinct, and premium — 100% remote.
       </p>
 <div class="flex flex-wrap items-center gap-space-sm">
-<a class="magnetic-btn group px-7 py-4 bg-[#0d0e12] text-white font-label-caps text-label-caps uppercase tracking-wider font-bold inline-flex items-center gap-2 transition-all hover:bg-[#c8f322] hover:text-[#171e00] shadow-lg active:scale-95" href="https://meet-withmuhammad.lovable.app/" rel="noopener noreferrer" target="_blank">
+<a class="magnetic-btn group px-7 py-4 bg-[#0d0e12] text-white font-label-caps text-label-caps uppercase tracking-wider font-bold inline-flex items-center gap-2 transition-all hover:bg-[#c8f322] hover:text-[#171e00] shadow-lg active:scale-95" href="https://meet-withmuhammad.lovable.app/" rel="noopener noreferrer" target="_blank" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">
 <span>BOOK A FREE 15-MIN CALL</span>
 <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">calendar_today</span>
 </a>
-<a class="magnetic-btn group px-7 py-4 bg-white/90 backdrop-blur-sm text-[#0d0e12] border border-[#0d0e12]/15 font-label-caps text-label-caps uppercase tracking-wider font-semibold inline-flex items-center gap-2 hover:bg-[#0d0e12] hover:text-white transition-all shadow-sm" href="#work">
+<a class="magnetic-btn group px-7 py-4 bg-white/90 backdrop-blur-sm text-[#0d0e12] border border-[#0d0e12]/15 font-label-caps text-label-caps uppercase tracking-wider font-semibold inline-flex items-center gap-2 hover:bg-[#0d0e12] hover:text-white transition-all shadow-sm" href="#work" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">
 <span>EXPLORE WORK</span>
 <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-y-0.5">arrow_downward</span>
 </a>
 </div>
 </div>
 </div>
-<!-- Right Side: Architectural Sketch-to-Color Portrait Card -->
+<!-- Right Side: Revamped High-End Architectural Designer Badge / ID Card -->
 <div class="lg:col-span-4 flex justify-start lg:justify-end">
-<div class="portrait-sketch-card group relative w-full max-w-[280px] sm:max-w-[310px] rounded-2xl bg-white/95 p-3.5 backdrop-blur-md border border-[#0d0e12]/10 cursor-pointer overflow-hidden transition-all duration-700">
-<!-- Portrait Media Container -->
-<div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden bg-[#e5e5e0]">
-<img alt="Muhammad Usman portrait sketch to vibrant color" class="portrait-img-sketch w-full h-full object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwIsNynuBUYW8nVWSUbbMJleDcCL7YkuepbsRdhxoXxm4DyRJXtVNVcjw0rwrW-r7bJyPGeFUEEyK3Wz6W02f12LwBjcouKSx4uuT-bUAzFPupW9OwNkttXnyuqsaIkxSGIeks8eziGvtnsijBHTfYuUTH4IyS6oMHV_8P0rSD-VMX0FDlIchjAeIusoQ1-ZIhQlM9v77BR1f-UDNqCUErbE6Gy1PR14bO7kGHDGmeAQ_GUXc7MrRe" style="object-position: center 22%;"/>
-<!-- Fine Architectural Pencil/Blueprint Grid Overlay in default sketch mode -->
-<div class="sketch-overlay-grid absolute inset-0 pointer-events-none"></div>
-<!-- Blueprint Coordinate Marks -->
-<div class="absolute top-2.5 left-2.5 flex items-center gap-1 px-2 py-0.5 rounded bg-black/60 backdrop-blur-sm border border-white/20 text-white font-label-code text-[9px] tracking-widest uppercase">
-<span class="w-1.5 h-1.5 rounded-full bg-[#c8f322] animate-pulse"></span>
-<span>USMAN // ARCH-01</span>
+<div class="portrait-id-card group relative w-full max-w-[280px] rounded-2xl bg-white/90 backdrop-blur-md border border-neutral-200/80 shadow-2xl p-2.5 overflow-hidden cursor-pointer" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">
+<!-- Minimalist Top Architectural Tag & Status Beacon -->
+<div class="px-1.5 pt-1 pb-2 flex items-center justify-between border-b border-neutral-200/60 mb-2">
+<span class="font-label-code text-[9px] uppercase tracking-wider font-bold text-neutral-600">CREATIVE PARTNER / ARCHITECT</span>
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-neutral-100 border border-neutral-200">
+<span class="w-1.5 h-1.5 rounded-full bg-[#aed500] animate-pulse"></span>
+<span class="font-label-caps text-[8.5px] uppercase tracking-wider font-bold text-neutral-800">PKT (UTC+5)</span>
 </div>
-<div class="absolute bottom-2.5 right-2.5 px-2 py-0.5 rounded bg-white/80 group-hover:bg-[#0d0e12] group-hover:text-[#c8f322] transition-colors border border-black/10 text-[#0d0e12] font-label-code text-[9px] tracking-wider font-bold">
-          HOVER TO COLORIZE ↗
-        </div>
 </div>
-<!-- Card Bottom Monogram / Micro-spec -->
-<div class="mt-3 px-1 flex items-center justify-between">
+<!-- Portrait Media Frame with Elegant Architectural Duotone to Color Bloom -->
+<div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden bg-neutral-100">
+<img alt="Muhammad Usman portrait" class="portrait-id-img w-full h-full object-cover rounded-xl object-[center_20%]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsjUFCN_vbhMiFduGT9kYWNlF3ayX1VNO7actWSLqs7dcyZGsW03WQnOh1HEGG-5DULPqEJSXsWOBYehDlx6XW8IGx8wlv-6a89sN3jdTE2NEvY8rq7QiOVGwcDYhdl6dovYlUvzem3gK6HXvdHdgEQ6bpcd2fPp85Y0U3eDViFFoKEa_L-9JqlBMgyQ7gC7xKc4VMVnADTZ0FuneG-G6ibSPb8BdPdKvVDmHVeS3fjIE1yGAXStu6">
+<!-- Subtle Ambient ID Badge Coordinates -->
+<div class="absolute top-2 left-2 flex items-center gap-1.5 px-2 py-0.5 rounded bg-black/60 backdrop-blur-sm border border-white/20 text-white font-label-code text-[8.5px] tracking-widest uppercase">
+<span class="w-1.5 h-1.5 rounded-full bg-[#d4ff32] animate-ping"></span>
+<span>MU // 2025-DEV</span>
+</div>
+<div class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-white/90 group-hover:bg-[#0d0e12] group-hover:text-[#d4ff32] transition-colors border border-black/10 text-[#0d0e12] font-label-code text-[8.5px] tracking-wider font-bold">
+AVAILABLE FOR WORK
+</div>
+</div>
+<!-- Card Bottom Monogram & Verified Identity Spec -->
+<div class="mt-2.5 px-1 pb-0.5 flex items-center justify-between">
 <div>
-<span class="font-headline-md text-[14px] font-bold text-[#0d0e12] block tracking-tight">MUHAMMAD USMAN</span>
-<span class="font-label-code text-[10px] text-[#555860] block">FOUNDER • UI/UX ARCHITECT</span>
+<div class="flex items-center gap-1">
+<span class="font-headline-md text-[13.5px] font-bold text-[#0d0e12] tracking-tight">Muhammad Usman</span>
+<span class="material-symbols-outlined text-[14px] text-[#526600]" style="font-variation-settings: 'FILL' 1;">verified</span>
 </div>
-<span class="px-2 py-1 rounded bg-[#c8f322]/30 border border-[#171e00]/20 text-[#171e00] font-label-code text-[10px] font-bold">LIVE Q2</span>
+<span class="font-label-code text-[9.5px] text-neutral-500 block">UI/UX &amp; GRAPHICS PRACTITIONER</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-[#d4ff32]/30 border border-[#171e00]/20 text-[#171e00] font-label-code text-[9px] font-bold">VERIFIED</span>
 </div>
 </div>
 </div>
@@ -185,7 +348,7 @@
 <!-- ==========================================
        INTERACTIVE STATS CARDS (DYNAMIC REVEAL ON CURSOR HOVER)
        ========================================== -->
-<div class="w-full my-space-lg pointer-events-auto">
+<div class="w-full pointer-events-auto my-4">
 <div class="flex items-center justify-between gap-2 mb-3">
 <div class="flex items-center gap-2">
 <span class="w-2 h-2 rounded-full bg-[#aed500]"></span>
@@ -195,7 +358,7 @@
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-sm">
 <!-- Card 1: Experience & Seniority -->
-<div class="stat-card relative p-5 rounded-xl bg-white/90 backdrop-blur-md border border-[#0d0e12]/10 shadow-[0_4px_20px_rgba(0,0,0,0.04)] cursor-pointer overflow-hidden min-h-[120px] flex flex-col justify-center">
+<div class="stat-card relative p-5 rounded-xl bg-white/90 backdrop-blur-md border border-[#0d0e12]/10 shadow-[0_4px_20px_rgba(0,0,0,0.04)] cursor-pointer overflow-hidden min-h-[120px] flex flex-col justify-center" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">
 <!-- Default State -->
 <div class="state-default absolute inset-0 p-5 flex flex-col justify-between">
 <div class="flex items-center justify-between">
@@ -223,7 +386,7 @@
 </div>
 </div>
 <!-- Card 2: Global Client Reach -->
-<div class="stat-card relative p-5 rounded-xl bg-white/90 backdrop-blur-md border border-[#0d0e12]/10 shadow-[0_4px_20px_rgba(0,0,0,0.04)] cursor-pointer overflow-hidden min-h-[120px] flex flex-col justify-center">
+<div class="stat-card relative p-5 rounded-xl bg-white/90 backdrop-blur-md border border-[#0d0e12]/10 shadow-[0_4px_20px_rgba(0,0,0,0.04)] cursor-pointer overflow-hidden min-h-[120px] flex flex-col justify-center" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">
 <!-- Default State -->
 <div class="state-default absolute inset-0 p-5 flex flex-col justify-between">
 <div class="flex items-center justify-between">
@@ -251,7 +414,7 @@
 </div>
 </div>
 <!-- Card 3: Transparent Value Rate -->
-<div class="stat-card relative p-5 rounded-xl bg-white/90 backdrop-blur-md border border-[#0d0e12]/10 shadow-[0_4px_20px_rgba(0,0,0,0.04)] cursor-pointer overflow-hidden min-h-[120px] flex flex-col justify-center">
+<div class="stat-card relative p-5 rounded-xl bg-white/90 backdrop-blur-md border border-[#0d0e12]/10 shadow-[0_4px_20px_rgba(0,0,0,0.04)] cursor-pointer overflow-hidden min-h-[120px] flex flex-col justify-center" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">
 <!-- Default State -->
 <div class="state-default absolute inset-0 p-5 flex flex-col justify-between">
 <div class="flex items-center justify-between">
@@ -279,7 +442,7 @@
 </div>
 </div>
 <!-- Card 4: Response Velocity -->
-<div class="stat-card relative p-5 rounded-xl bg-white/90 backdrop-blur-md border border-[#0d0e12]/10 shadow-[0_4px_20px_rgba(0,0,0,0.04)] cursor-pointer overflow-hidden min-h-[120px] flex flex-col justify-center">
+<div class="stat-card relative p-5 rounded-xl bg-white/90 backdrop-blur-md border border-[#0d0e12]/10 shadow-[0_4px_20px_rgba(0,0,0,0.04)] cursor-pointer overflow-hidden min-h-[120px] flex flex-col justify-center" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">
 <!-- Default State -->
 <div class="state-default absolute inset-0 p-5 flex flex-col justify-between">
 <div class="flex items-center justify-between">
@@ -339,9 +502,9 @@
        REST OF PAGE WRAPPER: OBSIDIAN DARK ARCHITECTURAL THEME
        WITH DYNAMIC INTERACTIVE SCROLLING GRID & NODE NETWORK
        ========================================== -->
-<div class="w-full bg-[#0b0c10] border-t border-white/10 relative overflow-hidden" id="dark-grid-container">
+<div class="w-full bg-[#0b0c10] border-t border-white/10 relative overflow-hidden" id="dark-grid-container" style="--mouse-x: 370px; --mouse-y: 9625px; --scroll-y: 1609.803955078125px;">
 <!-- Scrolling Grid Dynamic Canvas & Matrix Layers -->
-<canvas id="architectural-grid-canvas"></canvas>
+<canvas id="architectural-grid-canvas" width="1280" height="8437"></canvas>
 <div class="scrolling-grid-layer"></div>
 <div class="mouse-glow-tracker" id="mouse-glow-layer"></div>
 <!-- Ambient Perspective Depth Lines -->
@@ -381,7 +544,7 @@
 </div>
 </div>
 <!-- PROJECT 01: AI DECODE -->
-<article class="project-card w-full bg-surface-container-low/80 backdrop-blur-md border border-white/10 rounded-xl p-space-md md:p-space-xl flex flex-col lg:grid lg:grid-cols-12 gap-space-lg items-center group relative overflow-hidden shadow-2xl hover:border-primary-container/40 transition-all duration-300">
+<article class="project-card w-full bg-surface-container-low/80 backdrop-blur-md border border-white/10 rounded-xl p-space-md md:p-space-xl flex flex-col lg:grid lg:grid-cols-12 gap-space-lg items-center group relative overflow-hidden shadow-2xl hover:border-primary-container/40 transition-all duration-300" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">
 <div class="lg:col-span-5 flex flex-col justify-between h-full w-full">
 <div>
 <div class="flex items-center gap-space-xs mb-space-sm">
@@ -417,16 +580,16 @@
 <!-- Visual Showcase Interactive Canvas -->
 <div class="lg:col-span-7 w-full flex flex-col gap-space-sm">
 <div class="relative w-full aspect-[16/10] bg-surface-container-lowest rounded-xl overflow-hidden group-hover:scale-[1.01] transition-transform duration-500 shadow-2xl border border-white/10">
-<img alt="AI Decode platform showcase perspective mockup" class="w-full h-full object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida/ALJJyrB7x8wFh4-Ss40ijpyTTYP-kMaQHr9YM-dICobdUqTtZAXK2GytVzInvCcCPvdqtQXf2aP9uz-oTDrWCLCn2YHcf779pUJSexZsx3uhpTjEKN-omvY1_HgSDxOHFECgryim7zFaVCz6T1U4rk7li0jOC63NZc7SkaT3_55gzx28HhUAiXZY3OEvbGIuy8sJchMHIy_Qm0lUTXrRvTou_79IxY9IkJXt1sbfeUjMIu8" style="object-position: center center;"/>
+<img alt="AI Decode platform showcase perspective mockup" class="w-full h-full object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida/ALJJyrB7x8wFh4-Ss40ijpyTTYP-kMaQHr9YM-dICobdUqTtZAXK2GytVzInvCcCPvdqtQXf2aP9uz-oTDrWCLCn2YHcf779pUJSexZsx3uhpTjEKN-omvY1_HgSDxOHFECgryim7zFaVCz6T1U4rk7li0jOC63NZc7SkaT3_55gzx28HhUAiXZY3OEvbGIuy8sJchMHIy_Qm0lUTXrRvTou_79IxY9IkJXt1sbfeUjMIu8" style="object-position: center center;">
 </div>
 </div>
 </article>
 <!-- PROJECT 02: GROW & GRAPHICS -->
-<article class="project-card w-full bg-surface-container-low/80 backdrop-blur-md border border-white/10 rounded-xl p-space-md md:p-space-xl flex flex-col lg:grid lg:grid-cols-12 gap-space-lg items-center group relative overflow-hidden shadow-2xl hover:border-primary-container/40 transition-all duration-300">
+<article class="project-card w-full bg-surface-container-low/80 backdrop-blur-md border border-white/10 rounded-xl p-space-md md:p-space-xl flex flex-col lg:grid lg:grid-cols-12 gap-space-lg items-center group relative overflow-hidden shadow-2xl hover:border-primary-container/40 transition-all duration-300" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">
 <!-- Media Canvas -->
 <div class="lg:col-span-7 w-full flex flex-col gap-space-sm order-2 lg:order-1">
 <div class="relative w-full aspect-[16/10] bg-surface-container-lowest rounded-xl overflow-hidden group-hover:scale-[1.01] transition-transform duration-500 shadow-2xl border border-white/10">
-<img alt="Grow &amp; Graphics studio device mockup showcase" class="w-full h-full object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida/ALJJyrAr6THRSbid3AIbjKet0KbybYx76rgGbUwF-SIM9pBd0SugfP4gNl1crQ5K_hjy_EHg1ED5x-K3oPyScGm5kdInm-k67N3mMoLR1LY4ird3u3zkdF3XP9ItNOUsKsesXVpOgsJbsGtScU0IEG2o6jkRqHqxU0h70M1O0eI3Os1BdWuvETQGUb5rTpQnHWttl0p0B1R8ZUOrPxMPS9gJO216yA-qScvb3ScKAGaGFp8" style="object-position: center center;"/>
+<img alt="Grow &amp; Graphics studio device mockup showcase" class="w-full h-full object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida/ALJJyrAr6THRSbid3AIbjKet0KbybYx76rgGbUwF-SIM9pBd0SugfP4gNl1crQ5K_hjy_EHg1ED5x-K3oPyScGm5kdInm-k67N3mMoLR1LY4ird3u3zkdF3XP9ItNOUsKsesXVpOgsJbsGtScU0IEG2o6jkRqHqxU0h70M1O0eI3Os1BdWuvETQGUb5rTpQnHWttl0p0B1R8ZUOrPxMPS9gJO216yA-qScvb3ScKAGaGFp8" style="object-position: center center;">
 </div>
 </div>
 <!-- Description Block -->
@@ -464,7 +627,7 @@
 </div>
 </article>
 <!-- PROJECT 03: MEET WITH MUHAMMAD -->
-<article class="project-card w-full bg-surface-container-low/80 backdrop-blur-md border border-white/10 rounded-xl p-space-md md:p-space-xl flex flex-col lg:grid lg:grid-cols-12 gap-space-lg items-center group relative overflow-hidden shadow-2xl hover:border-primary-container/40 transition-all duration-300">
+<article class="project-card w-full bg-surface-container-low/80 backdrop-blur-md border border-white/10 rounded-xl p-space-md md:p-space-xl flex flex-col lg:grid lg:grid-cols-12 gap-space-lg items-center group relative overflow-hidden shadow-2xl hover:border-primary-container/40 transition-all duration-300" style="translate: none; rotate: none; scale: none; opacity: 0; transform: translate(0px, 50px);">
 <div class="lg:col-span-5 flex flex-col justify-between h-full w-full">
 <div>
 <div class="flex items-center gap-space-xs mb-space-sm">
@@ -500,7 +663,7 @@
 <!-- Calendar Terminal Visual Canvas -->
 <div class="lg:col-span-7 w-full flex flex-col gap-space-sm">
 <div class="relative w-full aspect-[16/10] bg-surface-container-lowest rounded-xl overflow-hidden group-hover:scale-[1.01] transition-transform duration-500 shadow-2xl border border-white/10">
-<img alt="Meet with Muhammad minimal dark perspective mockup" class="w-full h-full object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida/ALJJyrDefdkKzwIRALxEd4vrY3m_mTrwj0oKAAAu2sJ0_W_R3f5VqzfJJYERP5pAtOW3NX9xIajdTT5SzJO7YRmlvIGrGwQvry9QY9u_YyNQCP6noDbEP7daMvzGl7_Mvc48LR_KO3ZRDGRX_K7FMemTruFbjRS5HkrNzQBu4QURGPpBYL9n3omWx3dTXfuRFL5Pp0L5JmrLRa7Bl0GktFERy3Q-uOH4njIcqufg1HxWwsFO" style="object-position: center center;"/>
+<img alt="Meet with Muhammad minimal dark perspective mockup" class="w-full h-full object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida/ALJJyrDefdkKzwIRALxEd4vrY3m_mTrwj0oKAAAu2sJ0_W_R3f5VqzfJJYERP5pAtOW3NX9xIajdTT5SzJO7YRmlvIGrGwQvry9QY9u_YyNQCP6noDbEP7daMvzGl7_Mvc48LR_KO3ZRDGRX_K7FMemTruFbjRS5HkrNzQBu4QURGPpBYL9n3omWx3dTXfuRFL5Pp0L5JmrLRa7Bl0GktFERy3Q-uOH4njIcqufg1HxWwsFO" style="object-position: center center;">
 </div>
 </div>
 </article>
@@ -517,7 +680,7 @@
 <span class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest">BEHIND THE CRAFT</span>
 </div>
 <div class="relative w-full aspect-[4/5] bg-surface-container rounded-xl overflow-hidden shadow-2xl border border-white/10">
-<img alt="Muhammad Usman - Graphics &amp; UI/UX Expert" class="w-full h-full object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwIsNynuBUYW8nVWSUbbMJleDcCL7YkuepbsRdhxoXxm4DyRJXtVNVcjw0rwrW-r7bJyPGeFUEEyK3Wz6W02f12LwBjcouKSx4uuT-bUAzFPupW9OwNkttXnyuqsaIkxSGIeks8eziGvtnsijBHTfYuUTH4IyS6oMHV_8P0rSD-VMX0FDlIchjAeIusoQ1-ZIhQlM9v77BR1f-UDNqCUErbE6Gy1PR14bO7kGHDGmeAQ_GUXc7MrRe" style="object-position: center 20%;"/>
+<img alt="Muhammad Usman - Graphics &amp; UI/UX Expert" class="w-full h-full object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsjUFCN_vbhMiFduGT9kYWNlF3ayX1VNO7actWSLqs7dcyZGsW03WQnOh1HEGG-5DULPqEJSXsWOBYehDlx6XW8IGx8wlv-6a89sN3jdTE2NEvY8rq7QiOVGwcDYhdl6dovYlUvzem3gK6HXvdHdgEQ6bpcd2fPp85Y0U3eDViFFoKEa_L-9JqlBMgyQ7gC7xKc4VMVnADTZ0FuneG-G6ibSPb8BdPdKvVDmHVeS3fjIE1yGAXStu6" style="object-position: center 20%;">
 <div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
 <div class="absolute bottom-6 left-6 right-6 p-4 bg-surface-container/90 backdrop-blur-md rounded-lg flex items-center justify-between border border-white/10 shadow-lg">
 <div>
@@ -577,12 +740,12 @@
 </div>
 <!-- Editorial Stacked Directory -->
 <div class="flex flex-col gap-3">
-<div class="service-row group p-space-md md:p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 hover:border-primary-container/40 rounded-xl transition-all duration-300 flex flex-col md:flex-row md:items-center justify-between gap-space-md shadow-md"><div class="flex items-start md:items-center gap-space-md"><span class="font-label-code text-label-code text-secondary group-hover:text-primary-container transition-colors">01</span><div><h3 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface font-bold tracking-tight group-hover:text-primary-container transition-colors">BRAND STRATEGY</h3><p class="font-body-md text-body-md text-secondary mt-1 max-w-xl">Audience research, brand positioning, distinctive tone of voice, competitive whitespace mapping, and foundational visual direction.</p></div></div><div class="flex items-center gap-3"><span class="px-3 py-1 bg-surface-container border border-white/10 rounded font-label-code text-label-code text-primary-container font-bold">$10/HR OR FIXED SCOPE</span><span class="w-10 h-10 rounded-full bg-surface border border-white/10 flex items-center justify-center text-on-surface group-hover:bg-primary-container group-hover:text-on-primary-fixed transition-colors"><span class="material-symbols-outlined text-[18px]">arrow_outward</span></span></div></div>
-<div class="service-row group p-space-md md:p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 hover:border-primary-container/40 rounded-xl transition-all duration-300 flex flex-col md:flex-row md:items-center justify-between gap-space-md shadow-md"><div class="flex items-start md:items-center gap-space-md"><span class="font-label-code text-label-code text-secondary group-hover:text-primary-container transition-colors">02</span><div><h3 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface font-bold tracking-tight group-hover:text-primary-container transition-colors">LOGO &amp; IDENTITY</h3><p class="font-body-md text-body-md text-secondary mt-1 max-w-xl">Bespoke logo suite, vector mastermarks, brand mark variations, full typography scale, color harmonies, and ready-to-use vector assets.</p></div></div><div class="flex items-center gap-3"><span class="px-3 py-1 bg-surface-container border border-white/10 rounded font-label-code text-label-code text-primary-container font-bold">FROM $50 • 3 CONCEPTS, 2 REVISIONS</span><span class="w-10 h-10 rounded-full bg-surface border border-white/10 flex items-center justify-center text-on-surface group-hover:bg-primary-container group-hover:text-on-primary-fixed transition-colors"><span class="material-symbols-outlined text-[18px]">arrow_outward</span></span></div></div>
-<div class="service-row group p-space-md md:p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 hover:border-primary-container/40 rounded-xl transition-all duration-300 flex flex-col md:flex-row md:items-center justify-between gap-space-md shadow-md"><div class="flex items-start md:items-center gap-space-md"><span class="font-label-code text-label-code text-secondary group-hover:text-primary-container transition-colors">03</span><div><h3 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface font-bold tracking-tight group-hover:text-primary-container transition-colors">BRAND GUIDELINES</h3><p class="font-body-md text-body-md text-secondary mt-1 max-w-xl">Comprehensive identity manual covering digital &amp; print rules, logo safety margins, palette codes (HEX/RGB/CMYK), typography stacks, and social media starter kit.</p></div></div><div class="flex items-center gap-3"><span class="px-3 py-1 bg-surface-container border border-white/10 rounded font-label-code text-label-code text-primary-container font-bold">FROM $150 • GUIDELINES &amp; SOCIAL KIT</span><span class="w-10 h-10 rounded-full bg-surface border border-white/10 flex items-center justify-center text-on-surface group-hover:bg-primary-container group-hover:text-on-primary-fixed transition-colors"><span class="material-symbols-outlined text-[18px]">arrow_outward</span></span></div></div>
-<div class="service-row group p-space-md md:p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 hover:border-primary-container/40 rounded-xl transition-all duration-300 flex flex-col md:flex-row md:items-center justify-between gap-space-md shadow-md"><div class="flex items-start md:items-center gap-space-md"><span class="font-label-code text-label-code text-secondary group-hover:text-primary-container transition-colors">04</span><div><h3 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface font-bold tracking-tight group-hover:text-primary-container transition-colors">UI / UX &amp; WEBSITES</h3><p class="font-body-md text-body-md text-secondary mt-1 max-w-xl">High-converting desktop &amp; mobile interfaces, complete wireframing, interactive prototypes, Figma design tokens, and smooth engineer-ready asset handoffs.</p></div></div><div class="flex items-center gap-3"><span class="px-3 py-1 bg-surface-container border border-white/10 rounded font-label-code text-label-code text-primary-container font-bold">FROM $100 • HOMEPAGE + 3 INNER PAGES</span><span class="w-10 h-10 rounded-full bg-surface border border-white/10 flex items-center justify-center text-on-surface group-hover:bg-primary-container group-hover:text-on-primary-fixed transition-colors"><span class="material-symbols-outlined text-[18px]">arrow_outward</span></span></div></div>
-<div class="service-row group p-space-md md:p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 hover:border-primary-container/40 rounded-xl transition-all duration-300 flex flex-col md:flex-row md:items-center justify-between gap-space-md shadow-md"><div class="flex items-start md:items-center gap-space-md"><span class="font-label-code text-label-code text-secondary group-hover:text-primary-container transition-colors">05</span><div><h3 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface font-bold tracking-tight group-hover:text-primary-container transition-colors">PACKAGING &amp; PRODUCT GRAPHICS</h3><p class="font-body-md text-body-md text-secondary mt-1 max-w-xl">Custom retail packaging, tactile unboxing collateral, product labels, 3D mockups, dielines, and print-ready production files with certified supplier specs.</p></div></div><div class="flex items-center gap-3"><span class="px-3 py-1 bg-surface-container border border-white/10 rounded font-label-code text-label-code text-primary-container font-bold">FROM $80 • PRINT-READY DIELINES</span><span class="w-10 h-10 rounded-full bg-surface border border-white/10 flex items-center justify-center text-on-surface group-hover:bg-primary-container group-hover:text-on-primary-fixed transition-colors"><span class="material-symbols-outlined text-[18px]">arrow_outward</span></span></div></div>
-<div class="service-row group p-space-md md:p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 hover:border-primary-container/40 rounded-xl transition-all duration-300 flex flex-col md:flex-row md:items-center justify-between gap-space-md shadow-md"><div class="flex items-start md:items-center gap-space-md"><span class="font-label-code text-label-code text-secondary group-hover:text-primary-container transition-colors">06</span><div><h3 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface font-bold tracking-tight group-hover:text-primary-container transition-colors">CAMPAIGN &amp; SOCIAL DESIGN</h3><p class="font-body-md text-body-md text-secondary mt-1 max-w-xl">High-velocity ad creatives, organic social suites (Instagram/LinkedIn/X), hero presentation decks, and email campaign graphics with rapid turnaround.</p></div></div><div class="flex items-center gap-3"><span class="px-3 py-1 bg-surface-container border border-white/10 rounded font-label-code text-label-code text-primary-container font-bold">FROM $30 • 3 POSTS / 2-3 DAYS</span><span class="w-10 h-10 rounded-full bg-surface border border-white/10 flex items-center justify-center text-on-surface group-hover:bg-primary-container group-hover:text-on-primary-fixed transition-colors"><span class="material-symbols-outlined text-[18px]">arrow_outward</span></span></div></div>
+<div class="service-row group p-space-md md:p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 hover:border-primary-container/40 rounded-xl transition-all duration-300 flex flex-col md:flex-row md:items-center justify-between gap-space-md shadow-md" style="translate: none; rotate: none; scale: none; opacity: 0; transform: translate(0px, 30px);"><div class="flex items-start md:items-center gap-space-md"><span class="font-label-code text-label-code text-secondary group-hover:text-primary-container transition-colors">01</span><div><h3 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface font-bold tracking-tight group-hover:text-primary-container transition-colors">BRAND STRATEGY</h3><p class="font-body-md text-body-md text-secondary mt-1 max-w-xl">Audience research, brand positioning, distinctive tone of voice, competitive whitespace mapping, and foundational visual direction.</p></div></div><div class="flex items-center gap-3"><span class="px-3 py-1 bg-surface-container border border-white/10 rounded font-label-code text-label-code text-primary-container font-bold">$10/HR OR FIXED SCOPE</span><span class="w-10 h-10 rounded-full bg-surface border border-white/10 flex items-center justify-center text-on-surface group-hover:bg-primary-container group-hover:text-on-primary-fixed transition-colors"><span class="material-symbols-outlined text-[18px]">arrow_outward</span></span></div></div>
+<div class="service-row group p-space-md md:p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 hover:border-primary-container/40 rounded-xl transition-all duration-300 flex flex-col md:flex-row md:items-center justify-between gap-space-md shadow-md" style="translate: none; rotate: none; scale: none; opacity: 0; transform: translate(0px, 30px);"><div class="flex items-start md:items-center gap-space-md"><span class="font-label-code text-label-code text-secondary group-hover:text-primary-container transition-colors">02</span><div><h3 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface font-bold tracking-tight group-hover:text-primary-container transition-colors">LOGO &amp; IDENTITY</h3><p class="font-body-md text-body-md text-secondary mt-1 max-w-xl">Bespoke logo suite, vector mastermarks, brand mark variations, full typography scale, color harmonies, and ready-to-use vector assets.</p></div></div><div class="flex items-center gap-3"><span class="px-3 py-1 bg-surface-container border border-white/10 rounded font-label-code text-label-code text-primary-container font-bold">FROM $50 • 3 CONCEPTS, 2 REVISIONS</span><span class="w-10 h-10 rounded-full bg-surface border border-white/10 flex items-center justify-center text-on-surface group-hover:bg-primary-container group-hover:text-on-primary-fixed transition-colors"><span class="material-symbols-outlined text-[18px]">arrow_outward</span></span></div></div>
+<div class="service-row group p-space-md md:p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 hover:border-primary-container/40 rounded-xl transition-all duration-300 flex flex-col md:flex-row md:items-center justify-between gap-space-md shadow-md" style="translate: none; rotate: none; scale: none; opacity: 0; transform: translate(0px, 30px);"><div class="flex items-start md:items-center gap-space-md"><span class="font-label-code text-label-code text-secondary group-hover:text-primary-container transition-colors">03</span><div><h3 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface font-bold tracking-tight group-hover:text-primary-container transition-colors">BRAND GUIDELINES</h3><p class="font-body-md text-body-md text-secondary mt-1 max-w-xl">Comprehensive identity manual covering digital &amp; print rules, logo safety margins, palette codes (HEX/RGB/CMYK), typography stacks, and social media starter kit.</p></div></div><div class="flex items-center gap-3"><span class="px-3 py-1 bg-surface-container border border-white/10 rounded font-label-code text-label-code text-primary-container font-bold">FROM $150 • GUIDELINES &amp; SOCIAL KIT</span><span class="w-10 h-10 rounded-full bg-surface border border-white/10 flex items-center justify-center text-on-surface group-hover:bg-primary-container group-hover:text-on-primary-fixed transition-colors"><span class="material-symbols-outlined text-[18px]">arrow_outward</span></span></div></div>
+<div class="service-row group p-space-md md:p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 hover:border-primary-container/40 rounded-xl transition-all duration-300 flex flex-col md:flex-row md:items-center justify-between gap-space-md shadow-md" style="translate: none; rotate: none; scale: none; opacity: 0; transform: translate(0px, 30px);"><div class="flex items-start md:items-center gap-space-md"><span class="font-label-code text-label-code text-secondary group-hover:text-primary-container transition-colors">04</span><div><h3 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface font-bold tracking-tight group-hover:text-primary-container transition-colors">UI / UX &amp; WEBSITES</h3><p class="font-body-md text-body-md text-secondary mt-1 max-w-xl">High-converting desktop &amp; mobile interfaces, complete wireframing, interactive prototypes, Figma design tokens, and smooth engineer-ready asset handoffs.</p></div></div><div class="flex items-center gap-3"><span class="px-3 py-1 bg-surface-container border border-white/10 rounded font-label-code text-label-code text-primary-container font-bold">FROM $100 • HOMEPAGE + 3 INNER PAGES</span><span class="w-10 h-10 rounded-full bg-surface border border-white/10 flex items-center justify-center text-on-surface group-hover:bg-primary-container group-hover:text-on-primary-fixed transition-colors"><span class="material-symbols-outlined text-[18px]">arrow_outward</span></span></div></div>
+<div class="service-row group p-space-md md:p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 hover:border-primary-container/40 rounded-xl transition-all duration-300 flex flex-col md:flex-row md:items-center justify-between gap-space-md shadow-md" style="translate: none; rotate: none; scale: none; opacity: 0; transform: translate(0px, 30px);"><div class="flex items-start md:items-center gap-space-md"><span class="font-label-code text-label-code text-secondary group-hover:text-primary-container transition-colors">05</span><div><h3 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface font-bold tracking-tight group-hover:text-primary-container transition-colors">PACKAGING &amp; PRODUCT GRAPHICS</h3><p class="font-body-md text-body-md text-secondary mt-1 max-w-xl">Custom retail packaging, tactile unboxing collateral, product labels, 3D mockups, dielines, and print-ready production files with certified supplier specs.</p></div></div><div class="flex items-center gap-3"><span class="px-3 py-1 bg-surface-container border border-white/10 rounded font-label-code text-label-code text-primary-container font-bold">FROM $80 • PRINT-READY DIELINES</span><span class="w-10 h-10 rounded-full bg-surface border border-white/10 flex items-center justify-center text-on-surface group-hover:bg-primary-container group-hover:text-on-primary-fixed transition-colors"><span class="material-symbols-outlined text-[18px]">arrow_outward</span></span></div></div>
+<div class="service-row group p-space-md md:p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 hover:border-primary-container/40 rounded-xl transition-all duration-300 flex flex-col md:flex-row md:items-center justify-between gap-space-md shadow-md" style="translate: none; rotate: none; scale: none; opacity: 0; transform: translate(0px, 30px);"><div class="flex items-start md:items-center gap-space-md"><span class="font-label-code text-label-code text-secondary group-hover:text-primary-container transition-colors">06</span><div><h3 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface font-bold tracking-tight group-hover:text-primary-container transition-colors">CAMPAIGN &amp; SOCIAL DESIGN</h3><p class="font-body-md text-body-md text-secondary mt-1 max-w-xl">High-velocity ad creatives, organic social suites (Instagram/LinkedIn/X), hero presentation decks, and email campaign graphics with rapid turnaround.</p></div></div><div class="flex items-center gap-3"><span class="px-3 py-1 bg-surface-container border border-white/10 rounded font-label-code text-label-code text-primary-container font-bold">FROM $30 • 3 POSTS / 2-3 DAYS</span><span class="w-10 h-10 rounded-full bg-surface border border-white/10 flex items-center justify-center text-on-surface group-hover:bg-primary-container group-hover:text-on-primary-fixed transition-colors"><span class="material-symbols-outlined text-[18px]">arrow_outward</span></span></div></div>
 </div>
 </section>
 <!-- ==========================================
@@ -710,7 +873,7 @@
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
 <!-- Step 01 -->
-<div class="process-card p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 rounded-xl flex flex-col justify-between h-full group hover:border-primary-container/40 transition-all shadow-md">
+<div class="process-card p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 rounded-xl flex flex-col justify-between h-full group hover:border-primary-container/40 transition-all shadow-md" style="translate: none; rotate: none; scale: none; opacity: 0; transform: translate(0px, 40px);">
 <div>
 <div class="flex items-center justify-between mb-space-lg">
 <span class="font-label-code text-headline-md text-primary-container font-bold">01</span>
@@ -727,7 +890,7 @@
 </div>
 </div>
 <!-- Step 02 -->
-<div class="process-card p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 rounded-xl flex flex-col justify-between h-full group hover:border-primary-container/40 transition-all shadow-md">
+<div class="process-card p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 rounded-xl flex flex-col justify-between h-full group hover:border-primary-container/40 transition-all shadow-md" style="translate: none; rotate: none; scale: none; opacity: 0; transform: translate(0px, 40px);">
 <div>
 <div class="flex items-center justify-between mb-space-lg">
 <span class="font-label-code text-headline-md text-primary-container font-bold">02</span>
@@ -744,7 +907,7 @@
 </div>
 </div>
 <!-- Step 03 -->
-<div class="process-card p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 rounded-xl flex flex-col justify-between h-full group hover:border-primary-container/40 transition-all shadow-md">
+<div class="process-card p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 rounded-xl flex flex-col justify-between h-full group hover:border-primary-container/40 transition-all shadow-md" style="translate: none; rotate: none; scale: none; opacity: 0; transform: translate(0px, 40px);">
 <div>
 <div class="flex items-center justify-between mb-space-lg">
 <span class="font-label-code text-headline-md text-primary-container font-bold">03</span>
@@ -761,7 +924,7 @@
 </div>
 </div>
 <!-- Step 04 -->
-<div class="process-card p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 rounded-xl flex flex-col justify-between h-full group hover:border-primary-container/40 transition-all shadow-md">
+<div class="process-card p-space-lg bg-surface-container-low/80 backdrop-blur-sm border border-white/10 rounded-xl flex flex-col justify-between h-full group hover:border-primary-container/40 transition-all shadow-md" style="translate: none; rotate: none; scale: none; opacity: 0; transform: translate(0px, 40px);">
 <div>
 <div class="flex items-center justify-between mb-space-lg">
 <span class="font-label-code text-headline-md text-primary-container font-bold">04</span>
@@ -845,7 +1008,7 @@
                 Brand &amp; Logo
               </button>
 </div>
-<input id="selected-project-type" type="hidden" value="UI/UX Design"/>
+<input id="selected-project-type" type="hidden" value="UI/UX Design">
 </div>
 <!-- Step 2: Budget Range -->
 <div class="flex flex-col gap-2">
@@ -863,17 +1026,17 @@
                 $5,000+
               </button>
 </div>
-<input id="selected-budget" type="hidden" value="$3k - $5k"/>
+<input id="selected-budget" type="hidden" value="$3k - $5k">
 </div>
 <!-- Step 3: Client Details -->
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
 <div class="flex flex-col gap-1.5">
 <label class="font-label-caps text-[11px] text-secondary uppercase" for="client-name">YOUR NAME *</label>
-<input class="w-full px-4 py-3.5 bg-surface-container-lowest border border-white/10 text-on-surface rounded font-body-md focus:outline-none focus:ring-1 focus:ring-primary-container placeholder:text-surface-variant" id="client-name" placeholder="e.g. Sarah Jenkins" required="" type="text"/>
+<input class="w-full px-4 py-3.5 bg-surface-container-lowest border border-white/10 text-on-surface rounded font-body-md focus:outline-none focus:ring-1 focus:ring-primary-container placeholder:text-surface-variant" id="client-name" placeholder="e.g. Sarah Jenkins" required="" type="text">
 </div>
 <div class="flex flex-col gap-1.5">
 <label class="font-label-caps text-[11px] text-secondary uppercase" for="client-email">YOUR WORK EMAIL *</label>
-<input class="w-full px-4 py-3.5 bg-surface-container-lowest border border-white/10 text-on-surface rounded font-body-md focus:outline-none focus:ring-1 focus:ring-primary-container placeholder:text-surface-variant" id="client-email" placeholder="sarah@company.com" required="" type="email"/>
+<input class="w-full px-4 py-3.5 bg-surface-container-lowest border border-white/10 text-on-surface rounded font-body-md focus:outline-none focus:ring-1 focus:ring-primary-container placeholder:text-surface-variant" id="client-email" placeholder="sarah@company.com" required="" type="email">
 </div>
 </div>
 <!-- Step 4: Brief & Context -->
@@ -1085,7 +1248,7 @@
     const heroTl = gsap.timeline({ defaults: { ease: 'power3.out', duration: 1 } });
     heroTl
       .from('.hero-headline', { y: 40, opacity: 0, delay: 0.1 })
-      .from('.portrait-sketch-card', { y: 30, opacity: 0, scale: 0.95 }, '-=0.7')
+      .from('.portrait-id-card', { y: 30, opacity: 0, scale: 0.95 }, '-=0.7')
       .from('.hero-narrative', { y: 20, opacity: 0 }, '-=0.6')
       .from('.stat-card', { y: 24, opacity: 0, stagger: 0.08 }, '-=0.4')
       .from('.magnetic-btn', { scale: 0.95, opacity: 0, stagger: 0.1 }, '-=0.5');
@@ -1132,4 +1295,6 @@
     });
   });
 </script></main><footer class="w-full bg-[#08090c] border-t border-white/10 relative z-20"><div class="w-full px-margin-mobile md:px-margin pt-space-2xl pb-space-lg"><div class="flex flex-col lg:flex-row justify-between items-start gap-space-xl mb-space-2xl"><div class="max-w-xl"><span class="font-label-caps text-label-caps text-primary-container uppercase tracking-widest block mb-space-sm">DIGITAL ARCHITECTURE &amp; ARTIFACTS</span><h2 class="font-headline-xl text-headline-xl text-on-surface tracking-tighter uppercase font-bold mb-space-md">MUHAMMAD USMAN</h2><p class="font-editorial-accent text-editorial-accent italic text-secondary">Sculpting monumental digital monographs and high-contrast creative systems.</p></div><div class="grid grid-cols-2 sm:grid-cols-3 gap-space-lg w-full lg:w-auto"><div class="flex flex-col gap-space-xs"><span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-space-xs">INDEX</span><a class="font-label-code text-label-code text-secondary hover:text-primary-container transition-colors" data-path="work" href="#work">01 / WORK</a><a class="font-label-code text-label-code text-secondary hover:text-primary-container transition-colors" data-path="about" href="#about">02 / ABOUT</a><a class="font-label-code text-label-code text-secondary hover:text-primary-container transition-colors" data-path="services" href="#services">03 / SERVICES</a><a class="font-label-code text-label-code text-secondary hover:text-primary-container transition-colors" data-path="process" href="#process">04 / PROCESS</a><a class="font-label-code text-label-code text-secondary hover:text-primary-container transition-colors" data-path="contact" href="#contact">05 / CONTACT</a></div><div class="flex flex-col gap-space-xs"><span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-space-xs">PRESENCE</span><a class="font-label-code text-label-code text-secondary hover:text-primary-container transition-colors" href="#">LINKEDIN ↗</a><a class="font-label-code text-label-code text-secondary hover:text-primary-container transition-colors" href="#">FIGMA ↗</a><a class="font-label-code text-label-code text-secondary hover:text-primary-container transition-colors" href="#">LOVABLE SPACE ↗</a><a class="font-label-code text-label-code text-secondary hover:text-primary-container transition-colors" href="#">READ.CV ↗</a></div><div class="flex flex-col gap-space-xs col-span-2 sm:col-span-1"><span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-space-xs">STATION</span><span class="font-label-code text-label-code text-on-surface">PKT (UTC+5)</span><span class="font-label-code text-label-code text-on-surface-variant">LAHORE, PK</span><span class="font-label-code text-label-code text-primary-container mt-space-xs">OPEN STUDIO</span></div></div></div><div class="pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm border-t border-white/5"><div class="flex items-center gap-space-sm"><span class="font-label-code text-label-code text-on-surface-variant">© 2025 MUHAMMAD USMAN. ALL RIGHTS RESERVED.</span></div><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary-container transition-colors flex items-center gap-2 uppercase tracking-widest" href="#hero"><span>BACK TO TOP</span><span class="material-symbols-outlined text-[16px]">north</span></a></div></div></footer>
+
+
 </body></html>
